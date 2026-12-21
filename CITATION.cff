@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Multi-Model Reasoning Research: Fixed-Budget Multi-Model Collaboration Under Objective Evaluation"
+message: "If you use this repository or its experimental framework, please cite it as below."
+type: software
+authors:
+  - family-names: Naderali
+    given-names: Amirhossein
+repository-code: "https://github.com/amirhoseinnaderali-pixel/multi-model-reasoning-research"
+license: MIT
+version: 0.1.0
+date-released: 2026-10-06
