@@ -172,8 +172,7 @@ def main():
 
         out = Path("results/smoke_test/EXP-001") / f"{condition}.json"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(json.dumps(record, indent=2) + "
-", encoding="utf-8")
+        out.write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8")
 
     summary = {
         "run_scope": "smoke_test",
@@ -186,8 +185,7 @@ def main():
         "records": len(records),
     }
     Path("results/smoke_test/EXP-001/summary.json").write_text(
-        json.dumps(summary, indent=2) + "
-",
+        json.dumps(summary, indent=2) + "\n",
         encoding="utf-8",
     )
     print("REAL_EXECUTION_SMOKE_TEST COMPLETE")
