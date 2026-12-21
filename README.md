@@ -1,16 +1,8 @@
-# Multi-Model Reasoning Research
+# Multi-model collaboration under an inference budget
 
-**Fixed-Budget Multi-Model Collaboration under Objective Execution-Based Evaluation**
+When does asking another model help more than sampling the first model again? The experiment compares collaboration, debate, refinement and verification using execution-based evaluation.
 
-**Portfolio role.** A cross-model collaboration study: its C0–C6 semantics are local to this repository and are not a replication of the C0–C6 labels in other portfolio projects.
-
-> **Portfolio status:** `COMPLETED — RECORDED EMPIRICAL STUDY`
->
-> **EXP-001 status:** `IMPLEMENTED / INTERNALLY AUDITED / EXECUTED / RESULTS RECORDED`
->
-> **Results guide.** The public README retains the experimental protocol and recorded-study status. Task-level raw results are not committed publicly, so unreconciled aggregate numerical tables are intentionally omitted.
-
----
+The public materials describe the protocol. Task-level outputs are unavailable, so the ranking of strategies remains unresolved here. Condition identifiers C0–C6 apply only to this repository.
 
 ## Table of contents
 
