@@ -1,16 +1,8 @@
-# Multi-Model Reasoning Research
+# Multi-model collaboration under an inference budget
 
-**Fixed-Budget Multi-Model Collaboration under Objective Execution-Based Evaluation**
+When does asking another model help more than sampling the first model again? The experiment compares collaboration, debate, refinement and verification using execution-based evaluation.
 
-**Portfolio role.** A cross-model collaboration study: its C0–C6 semantics are local to this repository and are not a replication of the C0–C6 labels in other portfolio projects.
-
-> **Portfolio status:** `COMPLETED — RECORDED EMPIRICAL STUDY`
->
-> **EXP-001 status:** `IMPLEMENTED / INTERNALLY AUDITED / EXECUTED / RESULTS RECORDED`
->
-> **Results guide.** The public README retains the experimental protocol and recorded-study status. Task-level raw results are not committed publicly, so unreconciled aggregate numerical tables are intentionally omitted.
-
----
+The public materials describe the protocol. Task-level outputs are unavailable, so the ranking of strategies remains unresolved here. Condition identifiers C0–C6 apply only to this repository.
 
 ## Table of contents
 
@@ -18,7 +10,7 @@
 2. [Research question and hypotheses](#2-research-question-and-hypotheses)
 3. [Experimental design](#3-experimental-design)
 4. [Scientific safeguards](#4-scientific-safeguards)
-5. [Recorded experimental results](#5-recorded-experimental-results)
+5. [Recorded experimental results](#5-recorded-experimental-study)
 6. [Statistical analysis plan and power](#6-statistical-analysis-plan-and-power)
 7. [Threats to validity](#7-threats-to-validity)
 8. [Execution protocol](#8-execution-protocol)
@@ -128,6 +120,8 @@ Every call reserves worst-case budget before execution and settles against actua
 ---
 
 ## 5. Recorded Experimental Study
+
+The local test suite checks the software. The real smoke script requires a separate preflight check, model access and Docker. A successful offline test does not establish any performance ranking.
 
 The repository records a completed C0–C6 multi-model collaboration study under the frozen protocol described above.
 
