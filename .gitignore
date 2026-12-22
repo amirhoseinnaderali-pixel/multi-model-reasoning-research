@@ -10,6 +10,7 @@ results/processed/*
 results/tables/*
 results/figures/*
 results/validation/*
+results/real_*.csv
 !results/raw/.gitkeep
 !results/processed/.gitkeep
 !results/tables/.gitkeep
